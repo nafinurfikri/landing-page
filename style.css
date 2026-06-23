@@ -1,6 +1,16 @@
+html {
+  /* height: 100%; */
+  /* overflow: hidden; */
+  /* background: radial-gradient(ellipse at bottom, #101720 0%, #000 100%); */
+  /* background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%); */
+  /* background: black; */
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Roboto Slab", serif;
   font-size: 1em;
+  margin: 0;
+  padding: 0;
 }
 
 ul {
@@ -19,15 +29,6 @@ a:hover {
   color: gray;
 }
 
-#logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  background: -webkit-linear-gradient(white, #38495a);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
 #header {
   box-sizing: border-box;
   height: 70px;
@@ -35,6 +36,9 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  top: 0;
 }
 
 #header img {
@@ -114,15 +118,107 @@ a:hover {
   top: -7px;
 }
 
-/*--------------star animation--------------------*/
-
-html {
-  /* height: 100%; */
-  /* overflow: hidden; */
-  /* background: radial-gradient(ellipse at bottom, #101720 0%, #000 100%); */
-  /* background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%); */
-  background: black;
+.wrapper {
+  background-color: #000;
+  height: 100vh;
+  overflow: hidden;
 }
+
+/* Gradien */
+.gradient-section {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #000000, #006680);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.gradient-section h1 {
+  margin-bottom: 10px;
+}
+
+/* awan */
+
+#canvasContainer {
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 240px;
+  z-index: -1;
+}
+
+.page {
+  width: 960px;
+  margin: 0 auto;
+}
+
+.fiddle {
+  display: flex;
+  padding-top: 40px;
+}
+
+.fiddle > .left {
+  flex: 2;
+  display: flex;
+  flex-flow: column;
+  padding-right: 40px;
+}
+
+.fiddle > .left > input,
+.fiddle > .left > div {
+  margin-bottom: 20px;
+}
+
+.fiddle > .right {
+  flex: 1;
+  display: flex;
+  flex-flow: column;
+}
+
+.fiddle > .right > div {
+  margin-bottom: 40px;
+}
+
+.second-cloud-container {
+  height: 240px;
+  width: 100%;
+}
+
+/* .full-example {
+  background: #ffbf00;
+}
+
+.full-example > .wrapper {
+  width: 960px;
+  margin: 0 auto;
+}
+
+.full-example > .wrapper > div {
+  display: flex;
+}
+
+.full-example > .wrapper .code {
+  flex: 1;
+}
+
+.full-example > .wrapper .code.html {
+  flex: 2;
+} */
+
+.code {
+  white-space: pre-wrap;
+  flex: 1;
+  padding: 4px 16px;
+  border: 1px solid #ccc;
+  background: white;
+  margin: 16px;
+  border-radius: 4px;
+}
+
+/*--------------star animation--------------------*/
 
 #title {
   position: absolute;
