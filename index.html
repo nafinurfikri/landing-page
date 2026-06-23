@@ -23,24 +23,26 @@
 
   <body>
     <!-- Header Start -->
-    <header id="header">
-      <a href="/">
-        <img
-          src="https://ruangkreatif.com/nafi/src/assets/img/rk-green.png"
-          alt=""
-        />
-      </a>
-      <nav id="nav">
-        <button id="btn"><span id="hamburguer"></span></button>
-        <ul id="menu">
-          <li><a href="/">Agency</a></li>
-          <li><a href="/">School</a></li>
-          <li><a href="/">Festival</a></li>
-          <li><a href="/">Online</a></li>
-          <li><a href="/">Certificate</a></li>
-        </ul>
-      </nav>
+    <header class="navbar">
+      <div class="logo">
+        <img src="src/img/rk-logo-landscape.png" alt="Logo Ruang Kreatif" />
+      </div>
+      <button class="hamburger" id="hamburger-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
     </header>
+
+    <nav class="fullscreen-menu" id="fullscreen-menu">
+      <ul class="menu-links">
+        <li><a href="#">Agency</a></li>
+        <li><a href="#">School</a></li>
+        <li><a href="#">Online</a></li>
+        <li><a href="#">Certificate</a></li>
+        <li><a href="#">Festival</a></li>
+      </ul>
+    </nav>
     <!-- Header End -->
 
     <!-- Stars Background Start -->
@@ -177,6 +179,16 @@
           JQ_CODE = JQ_CODE.replace("BG_COLOR", formatColor(sky.bgColor));
           jq_code.innerHTML = JQ_CODE;
         }
+      });
+
+      // Hamburger Menu Script
+      const hamburgerBtn = document.getElementById("hamburger-btn");
+      const fullscreenMenu = document.getElementById("fullscreen-menu");
+
+      hamburgerBtn.addEventListener("click", () => {
+        // Menambah/menghapus class 'active' pada tombol dan menu
+        hamburgerBtn.classList.toggle("active");
+        fullscreenMenu.classList.toggle("active");
       });
     </script>
   </body>
