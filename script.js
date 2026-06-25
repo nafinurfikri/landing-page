@@ -1,7 +1,9 @@
-const btn = document.getElementById("btn");
+// Hamburger Menu Script
+const hamburgerBtn = document.getElementById("hamburger-btn");
+const fullscreenMenu = document.getElementById("fullscreen-menu");
 
-function classAdd() {
-  const nav = document.getElementById("nav");
-  nav.classList.toggle("active");
-}
-btn.addEventListener("click", classAdd);
+hamburgerBtn.addEventListener("click", () => {
+  // Menambah/menghapus class 'active' pada tombol dan menu
+  hamburgerBtn.classList.toggle("active");
+  fullscreenMenu.classList.toggle("active");
+});

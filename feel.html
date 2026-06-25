@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Container pembungkus card */
+      .uiverse-card {
+        width: 220px; /* Ukuran bisa disesuaikan */
+        height: 290px;
+        background: rgb(255, 255, 255);
+        /* Transisi all 0.4s persis seperti komponen Perfect Husky 88 */
+        transition: all 0.4s ease-in-out;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        cursor: pointer;
+        position: relative;
+      }
+
+      /* ==============================================
+   ANIMASI HOVER (Geser Bawah & Perubahan Radius)
+   ============================================== */
+      .uiverse-card:hover {
+        border-radius: 15px; /* Radius melengkung lebih tajam saat di-hover */
+
+        /* translateY menggeser card ke bawah sejauh 15px */
+        /* scale memberikan efek pop-out tipis khas Uiverse */
+        transform: translateY(15px) scale(1.02);
+
+        /* Bayangan menyesuaikan posisi */
+        box-shadow: 0px -5px 15px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Styling untuk area gambar */
+      .uiverse-card .image-container {
+        width: 100%;
+        height: 70%;
+        /* Warna fallback yang terinspirasi dari Husky 88 */
+        background: rgb(103, 225, 255);
+        overflow: hidden;
+      }
+
+      .uiverse-card .image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all 0.4s ease-in-out;
+      }
+
+      /* Efek zoom kecil pada gambar saat card disentuh */
+      .uiverse-card:hover .image-container img {
+        transform: scale(1.1);
+      }
+
+      /* Styling untuk area judul/teks */
+      .uiverse-card .text-container {
+        height: 30%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 15px;
+        background: #ffffff;
+      }
+
+      .uiverse-card .title {
+        font-size: 18px;
+        font-weight: 700;
+        color: #333;
+        text-align: center;
+        transition: all 0.4s ease-in-out;
+      }
+
+      /* Mengubah warna teks sedikit saat di-hover (opsional) */
+      .uiverse-card:hover .title {
+        color: rgb(103, 225, 255);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="uiverse-card">
+      <div class="image-container">
+        <img
+          src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60"
+          alt="FWBC OnSite App"
+        />
+      </div>
+      <div class="text-container">
+        <span class="title">FWBC OnSite App</span>
+      </div>
+    </div>
+  </body>
+</html>
