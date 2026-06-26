@@ -7,3 +7,6 @@ hamburgerBtn.addEventListener("click", () => {
   hamburgerBtn.classList.toggle("active");
   fullscreenMenu.classList.toggle("active");
 });
+
+// Script untuk menampilkan tahun saat ini di footer
+document.getElementById("currentYear").innerHTML = new Date().getFullYear();
