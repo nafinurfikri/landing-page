@@ -5,7 +5,6 @@ body {
   font-size: 1em;
   margin: 0;
   padding: 0;
-  /* height: 10000px; */
   background-color: #fff;
 }
 
@@ -131,6 +130,25 @@ body {
 }
 
 /* Bintang */
+.parallax-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.astronaut {
+  will-change: transform;
+  position: absolute;
+  left: 200px;
+}
+
+.astronaut img {
+  width: 300px;
+  height: auto;
+}
+
 #title {
   position: absolute;
   top: 50%;
@@ -553,9 +571,7 @@ body {
   color: #94a3b8;
 }
 
-/* Partner */
-
-/*--------------star animation--------------------*/
+/*star animation*/
 
 #stars1 {
   width: 1px;
@@ -2402,7 +2418,7 @@ body {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   #title {
     font-size: 32px;
   }
@@ -2429,6 +2445,14 @@ body {
   .card {
     width: 280px;
     height: 180px;
+  }
+
+  .astronaut {
+    left: 20px;
+  }
+
+  .astronaut img {
+    width: 180px;
   }
 }
 
